@@ -1,0 +1,12 @@
+KHCS V1.0 — Automated Node/native Canvas tests
+PASS: 100 unique presets, 15 categories, 15 effects
+PASS: All 100 templates rendered with unique image outputs using native Canvas
+PASS: 15 distinct foil rendering outputs
+PASS: Six preview modes and Thai text rendered at expected sizes
+PASS: Trim export PNG and 300 DPI metadata
+PASS: Uploaded image compositing path and placeholder differ
+PASS: Prompt uses edited Thai fields and requested output
+PASS: Project creation and overwrite using storage adapter
+PASS: Import normalization, bounds and invalid color validation
+PASS: Catalog search and output count
+LIMITATION: Chromium launch unavailable (missing executable); actual browser UI, download dialog, print, localStorage behavior and mobile layout not end-to-end tested. Native Canvas rendering and mocked DOM/storage checks are not a substitute for browser QA.
